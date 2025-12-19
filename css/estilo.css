@@ -1,0 +1,116 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+@font-face {
+  font-family: escola velha;
+  src: url(../Fontes/VarsityTeam-Bold.otf);
+}
+
+body {
+    background-color: rgb(243, 238, 0);
+}
+
+#container {
+    background-color: red;
+    margin: 0 auto ;
+    width: 80%;
+}
+
+nav {
+  width: 100%;
+  margin-bottom: 1%;
+  float: left;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: gray;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  text-align: center;
+  border-bottom: 1px solid white;
+}
+
+nav li {
+  display: inline-block;
+}
+
+nav li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 10px 20px;
+  text-decoration: none;
+}
+
+nav li a:hover {
+  background-color: black;
+}
+
+nav .active {
+  background-color: steelblue;
+}
+
+header {
+    background-color: blue;
+    padding: 4%;
+    text-align: center;
+    width: 94%;
+}
+
+main {
+    background-color: white;
+     float: left;
+     padding: 1%;
+     width: 100%;
+}
+
+footer {
+    background-color: gray;
+    margin-top: 80%;
+}
+
+#produtos td,
+#produtos th {
+  border: 1px solid black;
+  padding: 5px;
+}
+
+#produtos {
+  border-collapse: collapse;
+  width: 80%;
+  margin-top: 1%;
+}
+
+#produtos tr:nth-child(even) {
+  background-color: rgb(100, 100, 255);
+}
+
+#produtos tr:hover {
+  background-color: gray;
+}
+
+#produtos th {
+  background-color: yellow;
+  color: #000;
+  padding: 12px 0px;
+}
+
+h2 {
+  margin-bottom: 2%;
+}
+
+h3 {
+  margin-bottom: 1%;
+  font-family:  escola velha;
+}
+
+p {
+  margin-bottom: 1%;
+}
